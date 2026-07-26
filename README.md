@@ -6,8 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="www.linkedin.com/in/
-anudeep-modiboyina">
+  <a href="www.linkedin.com/in/anudeep-modiboyina">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:anudeep0496m@gmail.com">
@@ -76,8 +75,7 @@ anudeep-modiboyina">
 ### 📫 Let's Connect
 
 <p align="left">
-  <a href="www.linkedin.com/in/
-anudeep-modiboyina"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/></a>
+  <a href="www.linkedin.com/in/anudeep-modiboyina"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:anudeep0496m@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/></a>
 </p>
 
